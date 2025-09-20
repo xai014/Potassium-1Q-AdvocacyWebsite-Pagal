@@ -1,0 +1,88 @@
+.bgabout {
+    background-image: url("https://cdn.vectorstock.com/i/500p/29/64/dark-royal-green-gradient-vector-52062964.jpg");
+    background-size: cover;
+}
+
+.navbar a {
+    text-decoration: none;
+    color: rgb(255, 255, 255);
+    gap: 30px;
+    display:flex;
+}
+
+.navitem {
+    margin:20px;
+}
+
+
+.header {
+    padding: 5px;
+    display: flex;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    color: rgb(255, 255, 255);
+    font-size: large;
+    gap: 10px;
+}
+
+.header img {
+    width: 150px;
+    height: 100px;
+    padding: 10px;
+}
+
+.navbar {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    
+}
+
+.headerabout {
+    display:flex;
+    margin-left: auto;
+    align-items: center;
+}
+
+ table {
+    border: 3px solid black;
+    border-collapse: collapse;
+    border-spacing: 10px;
+    background-color: rgb(239, 241, 240);
+}
+
+ th, td {
+    border: 3px solid rgb(0, 0, 0);
+    padding: 10px;
+
+}
+
+.content {
+    display: flex;
+    align-items: center;
+}
+
+.aboutme h1 {
+    display: flex;
+    margin-left: 1010px;
+    color: rgb(255, 255, 255);
+}
+
+.table1{
+    display: flex;
+    align-items: auto;
+}
+
+.table1 p {
+    color: rgb(255, 255, 255);
+    display: flex;
+    width: 500px;
+    gap: 50px; 
+    font-size: 20px;
+    margin: 40px;
+    border-radius: 40px;
+}
+
+
+
+
+

@@ -1,0 +1,63 @@
+.bghome {
+    background-image: url("images/fireflyBGHOME.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 600px;
+}
+
+.navbar a {
+    text-decoration: none;
+    color: white;
+    gap: 30px;
+    display:flex;
+}
+
+.navitem {
+    margin:20px;
+}
+
+.header {
+    padding: 5px;
+    display: flex;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    color: white;
+    font-size: large;
+    gap: 10px;
+}
+
+.header img {
+    width: 150px;
+    height: 100px;
+    padding: 10px;
+}
+
+.navbar {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    
+}
+
+.headerhome {
+    display:flex;
+    margin-left: auto;
+    align-items: center;
+    color: rgb(255, 255, 255);
+}
+
+.text1 {
+    color: rgb(255, 255, 255);
+    margin-left: auto;
+    font-size: large;
+    
+}
+
+.paragraph2 p{
+    width: 500px;
+    font-size: 20px;
+}
+
+.explore a {
+    color:white;
+    text-decoration: none;
+}
